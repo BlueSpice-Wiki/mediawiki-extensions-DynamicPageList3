@@ -819,3 +819,6 @@ Many thanks to GreenReaper on GitHub for reporting and finding issues with core 
 * Fix minoredits=exclude
 * Fix "PHP Deprecated: Using ${var} in strings is deprecated, use {$var} instead"
 * Fix "PHP Deprecated: trim(): Passing null to parameter #1 ($string) of type string is deprecated"
+
+# Version 3.5.3
+* SECURITY: Fixed leakage of hidden/suppressed usernames ([GHSA-7pgw-q3qp-6pgq](https://github.com/Universal-Omega/DynamicPageList3/security/advisories/GHSA-7pgw-q3qp-6pgq)).
